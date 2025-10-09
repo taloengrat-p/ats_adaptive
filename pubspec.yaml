@@ -1,10 +1,9 @@
 name: ats_adaptive
 description: "A new Flutter package project."
 version: 0.0.1
-homepage:
 
 environment:
-  sdk: ^3.8.1
+  sdk: ^3.7.0
   flutter: ">=1.17.0"
 
 dependencies:
@@ -21,6 +20,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  
+  uses-material-design: true
 
   # To add assets to your package, add an assets section, like this:
   # assets:
